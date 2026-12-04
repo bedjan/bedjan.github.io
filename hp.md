@@ -59,3 +59,48 @@ Tato tiskárna nepoužívá výměnné kazety, ale sype se do ní tonerový prá
 * **Netlačit píst silou:** Pokud jde píst při doplňování ztuha, vyjměte tubu a znovu ji protřepejte. Násilným zatlačením můžete ulomit plastový mechanismus plnicího portu.
 * **Sledovat ukazatel +1 / +2:** Jedna tuba (2 500 stran) zvedne ukazatel o jeden stupeň. Pokud tiskárna ukazuje +2, můžete doplnit dvě tuby najednou.
 * **Čistota uvnitř tiskárny:** Pokud při doplňování přece jen unikne trochu prášku, nikdy ho nevysávejte běžným domácím vysavačem (jemný toner projde filtrem a zničí motor vysavače) – otřete ho pouze suchým nebo lehce navlhčeným hadříkem.
+
+---
+
+## 6. Zabezpečení sítě a vypnutí aktualizací (doporučené další kroky)
+1. **Zablokujte ji v routeru:** Přihlaste se do routeru, který přiděluje adresy `192.168.0.x`, najděte zařízení s IP `192.168.0.160` (název `NPIB81CC8`), nastavte mu rezervaci IP adresy a zakažte mu přístup na internet (WAN).
+2. **Zkontrolujte celkový počet stran a firmware:** V levém menu webového rozhraní tiskárny klikněte na **Device Configuration** – tam uvidíte úplný celkový počet vytištěných stran tiskárny i přesné datum verze firmwaru.
+3. **Vypněte automatické aktualizace:** V horním menu přejděte na záložku **System** a zkontrolujte, zda jsou vypnuté automatické aktualizace firmwaru (*Printer Updates*), aby nedošlo k budoucímu zablokování neoriginálních náplní.
+
+---
+
+## 7. Ovládací panel: Tlačítka, kombinace a kontrolky
+
+### Tlačítka a jejich funkce
+
+| Tlačítko / Ikona | Jak ho použít | Co tím spustíte nebo zjistíte |
+| :--- | :--- | :--- |
+| **Napájení (Vypínač)** | Krátký stisk | Zapne nebo vypne tiskárnu. |
+| **Obnovit / Pokračovat** *(šipka dolů na list papíru)* | Krátký stisk | Pokračuje v tisku po doplnění papíru, odstranění zaseknutí nebo při ručním oboustranném tisku. |
+| **Storno** *(červený křížek X)* | Krátký stisk | Okamžitě zruší aktuálně probíhající tiskovou úlohu. |
+| **Informace (i)** | Krátký stisk | Vytiskne **Informační stránku tiskárny** (stav spotřebního materiálu, síťové nastavení, IP adresa, heslo pro Wi-Fi Direct). |
+| **Wi-Fi** *(ikona antény se signálem)* | Krátký stisk / Podržení na 3 s | **Krátký stisk:** Zapne nebo vypne bezdrátové připojení.<br>**Podržení 3 s:** Spustí režim párování WPS (kontrolka začne blikat modře). |
+| **Wi-Fi Direct** *(ikona mobilu a tiskárny)* | Krátký stisk | Zapne nebo vypne přímou Wi-Fi síť tiskárny (pro připojení bez routeru). |
+
+### Kombinace tlačítek (servisní funkce)
+
+| Kombinace tlačítek | Jak dlouho držet | Co se stane |
+| :--- | :--- | :--- |
+| **Wi-Fi + Storno (X)** | Současně **3–5 sekund** | **Reset sítě:** Vymaže uloženou Wi-Fi síť i heslo a uvede tiskárnu do režimu prvotního párování. |
+| **Informace (i) + Obnovit** *(šipka)* | Současně **3 sekundy** | Vytiskne **Stránku konfigurace a stavu spotřebního materiálu** (celkový počet vytištěných stran, verze firmwaru, přesné procento životnosti válce). |
+| **Wi-Fi Direct + Informace (i)** | Současně **3 sekundy** | Vygeneruje nový bezpečnostní PIN / heslo pro přímé připojení přes Wi-Fi Direct. |
+
+### Stavové kontrolky na panelu (co znamenají)
+* **Ukazatel hladiny toneru (3 bílé dílky + ikona doplnění):**
+  * **3 dílky svítí:** Zásobník je plný (cca 2 500–5 000 stran).
+  * **1–2 dílky svítí:** Toner ubývá, doplnění ještě není nutné ani možné.
+  * **Svítí bílá ikona doplňovací tuby (+1 nebo +2):** Zásobník je připravený na doplnění 1 nebo 2 sad toneru HP 103A.
+  * **Bliká oranžový vykřičník u toneru:** Toner je téměř prázdný a je nutné ho doplnit.
+* **Kontrolka Zobrazovacího válce (ikona válce s vykřičníkem):**
+  * **Bliká oranžově:** Zobrazovací válec (HP 104A) dosáhl konce své životnosti (20 000 stran) nebo není správně zacvaknutý uvnitř tiskárny.
+* **Kontrolka Upozornění (oranžový trojúhelník s vykřičníkem):**
+  * Obecná chyba hardwaru – nejčastěji došel papír v zásobníku, je zaseknutý papír uvnitř, nebo není dovřený horní kryt tiskárny.
+* **Kontrolka Wi-Fi:**
+  * **Svítí modře:** Tiskárna je úspěšně připojená k vaší domácí Wi-Fi síti.
+  * **Bliká modře:** Tiskárna není připojená a čeká na spárování (režim nastavení nebo WPS).
+
