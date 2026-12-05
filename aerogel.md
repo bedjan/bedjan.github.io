@@ -1,40 +1,89 @@
-### Kde v Česku koupit aerogel (stavební i pro osobní použití)
+### Aerogel: Kompletní průvodce nejlepší tepelnou izolací současnosti
 
-Aerogel nekoupíš v běžném hobby marketu v regálu vedle polystyrenu – prodává se přes specializované stavebniny, e-shopy s izolacemi nebo v outdoorových obchodech (zde je zapracovaný přímo v oblečení a obuvi).
-
----
-
-### 1. Stavební aerogelové rohože a desky (na ostění oken, tepelné mosty, podlahy)
-
-Nejčastěji se prodává ve formě ohebných rohoží (tloušťka 5 mm nebo 10 mm) pod obchodními názvy **Spaceloft**, **Pyrogel** nebo **Agnis / Aerogel Thermal Blanket**.
-
-* **Specializované stavebniny a izolace (CZ):**
-  * **Izolace-info.cz / Nejlevnejsi-izolace.cz** – občas mívají skladem nebo na objednávku rohože *Spaceloft* (prodávají se i na běžné metry, nejen celé role).
-  * **Saint-Gobain / Weber / Rigips** – nabízejí systémové desky s aerogelem pro vnitřní zateplení (např. *Weber.therm aerogel* nebo *Rigitherm* s aerogelovou vrstvou) přes síť velkých stavebnin (**DEK**, **Pro-Doma**, **Izomat** – obvykle na objednávku na pobočce).
-  * **CIUR a.s.** – český distributor průmyslových a stavebních izolací, dodává aerogelové rohože *Pyrogel* a *Spaceloft* pro stavebnictví a potrubí.
-  * **Tepelná-izolace.cz / E-shop Tepelná technika** – dodávají tenké aerogelové pásy určené přímo na špalety kolem oken a podlahy.
-* **Zahraniční e-shopy s doručením do ČR (často lepší cena po metrech):**
-  * **Německý Amazon (Amazon.de) nebo eBay.de** – hledej pod hesly *„Aerogel Dämmmatte“* nebo *„Spaceloft 10mm“*. Často lze koupit menší přířezy (např. 1 × 1,4 m), což se vyplatí, pokud potřebuješ jen zateplit ostění u dvou oken a nechceš kupovat celou roli.
-
-> **Orientační cena:** Cca **800 – 1 500 Kč / m²** (u tloušťky 10 mm).
+**Aerogel** (přezdívaný „zmrzlý kouř“) je nejlehčí pevná látka na světě a nejúčinnější tepelný izolant, jaký dnes lidstvo umí vyrobit. Vzniká odsátím kapaliny z křemičitého gelu tak, aby se nezhroutila jeho mikroskopická kostra – výsledkem je pevná struktura tvořená z **95 až 99,8 % vzduchem** uzavřeným v nanopórech.
 
 ---
 
-### 2. Oblečení, rukavice a vložky do bot s aerogelem
+### 1. K čemu je dobrý a proč izoluje tak extrémně?
 
-Tady nehledáš surový aerogel, ale konkrétní produkty, které mají uvnitř všitou aerogelovou membránu (označovanou jako **PrimaLoft Gold Insulation Aerogel** nebo **Solarcore**):
+Běžné izolace (polystyren, vata) jen zpomalují proudění vzduchu. Aerogel blokuje všechny tři způsoby šíření tepla najednou:
+* **Vedení tepla:** Křemičitá kostra je tak jemná a spletitá, že teplo jí prochází jen minimálně.
+* **Proudění vzduchu:** Nanopóry jsou menší než 20 nanometrů – molekuly vzduchu v nich nemohou volně cirkulovat ani do sebe narážet.
+* **Sálání (radiaci):** Moderní rohože obsahují příměsi (např. uhlík), které odrážejí infračervené tepelné záření.
 
-* **Vložky do zimních bot:**
-  * **Značky:** *Olang*, *Sidas*, *Solarcore* nebo *Toasty Feet* (americké vložky s aerogelem, dostupné přes Amazon.de).
-  * **Kde hledat:** Outdoorové e-shopy (**4camping.cz**, **Hudysport.cz**, **Rockpoint.cz**, **Decathlon** – u vybraných zimních modelů Quechua/Forclaz).
-* **Zimní bundy a rukavice:**
-  * **Značky:** *Helly Hansen* (řada LIFA INFINITY / PrimaLoft Aerogel), *Outdoor Research* (rukavice s technologií *Aerogel* v dlaních a prstech), *Lowe Alpine*, *Jack Wolfskin* nebo *Columbia* (některé modely s technologií *Omni-Heat* kombinují odrazovou fólii a aerogel).
-  * **Kde hledat:** **Hudysport.cz**, **Rockpoint.cz**, **Hanibal.cz**, **Zalando.cz** (hledej v popisu produktu slovo *„Aerogel“*).
+> **Hlavní přínos v praxi:** Tam, kde bys potřeboval **15 až 20 cm** běžného polystyrenu nebo vaty, stačí **4 až 5 cm** aerogelu. Izoluje **3× až 4× lépe** než klasické materiály při stejné tloušťce.
 
 ---
 
-### 3. Na co si dát při nákupu pozor (aby ses nenapálil)
+### 2. Srovnání s ostatními tepelnými izolacemi
 
-1. **Pozor na „aerogelové“ nátěry a stěrky:** Na trhu se prodávají tzv. *termoizolační barvy* s příměsí aerogelových mikrokuliček. Mají sice své využití (snižují pocit chladu stěny na dotek), ale **nenahradí** 10mm aerogelovou rohož – vrstva nátěru o tloušťce 0,5 mm fyzikálně nedokáže zastavit únik tepla tak jako rohož.
-2. **Kupuj na metráž, ne celé role:** Celá průmyslová role má desítky metrů čtverečních a stojí desítky tisíc korun. Pro domácí použití (ostění oken, za radiátor, podlaha pod linkou) vždy hledej prodejce, který řeže na **m²** nebo **běžné metry**.
-3. **Ochranné pomůcky do košíku:** Pokud kupuješ stavební rohož *Spaceloft*, rovnou si přidej respirátor třídy **FFP2/FFP3** a gumové rukavice – při řezání z rohože práší jemný křemičitý prach.
+*(Součinitel tepelné vodivosti $\lambda$ udává, jak moc materiál vede teplo – **čím nižší číslo, tím lépe izoluje**.)*
+
+| Izolační materiál | Tepelná vodivost $\lambda$ [W/(m·K)] | Potřebná tloušťka pro stejný účinek | Orientační cena (za m² při stejném účinku) | Hlavní charakteristika |
+| :--- | :--- | :--- | :--- | :--- |
+| **Aerogel (rohož Spaceloft)** | **0,013 – 0,015** | **10 mm** | **800 – 1 500 Kč** | Extrémně tenký, ohebný, nehořlavý, paropropustný, drahý |
+| **Vakuové panely (VIP)** | 0,004 – 0,008 | 4 – 5 mm | 2 500 – 4 500 Kč | Ještě lepší než aerogel, ale nesmí se do nich říznout ani vrtat (ztratí vakuum) |
+| **PIR / PUR desky** | 0,022 – 0,024 | 16 – 18 mm | 250 – 400 Kč | Nejlepší poměr cena/tloušťka pro velké plochy, tvrdé desky |
+| **Šedý polystyren (EPS)** | 0,031 – 0,033 | 22 – 25 mm | 120 – 200 Kč | Levný standard na fasády, hořlavý, neprodyšný |
+| **Minerální / kamenná vata** | 0,035 – 0,039 | 25 – 30 mm | 150 – 250 Kč | Nehořlavá, skvěle tlumí hluk, při navlhnutí přestává izolovat |
+
+---
+
+### 3. Výhody a nevýhody aerogelu
+
+#### Výhody
+* **Minimální tloušťka:** Řeší místa, kam se žádná jiná izolace fyzicky nevejde.
+* **Nedegraduje tlakem:** Na rozdíl od vaty nebo péřové bundy neztrácí izolační schopnost ani při silném stlačení (funguje i pod podlahou nebo ve vložkách do bot).
+* **Vodoodpudivý a paropropustný:** Tekutou vodu odpuzuje (nenasákne a neplesniví), ale zároveň propouští vodní páru („dýchá“).
+* **Nehořlavost:** Odolá teplotám přes 600 °C (třída reakce na oheň A1/A2).
+* **Snadné tvarování:** Rohože lze ohýbat kolem trubek a stříhat běžnými nůžkami (na rozdíl od vakuových panelů).
+
+#### Nevýhody
+* **Vysoká cena:** Oproti polystyrenu nebo vatě je **5× až 10× dražší**. Nemá ekonomický smysl s ním zateplovat celou fasádu běžného domu.
+* **Prašnost při montáži:** Při stříhání a manipulaci se ze stavebních rohoží uvolňuje jemný křemičitý prach, který vysušuje kůži a sliznice (nutné rukavice a respirátor).
+
+---
+
+### 4. Kde všude a do čeho se dá použít?
+
+#### A. Stavebnictví a rekonstrukce bytu (kritická místa)
+* **Ostění (špalety) kolem oken a dveří:** Nejčastější místo vzniku plísní v bytě. K rámu okna se nevejde 10 cm polystyrenu, ale **10 mm aerogelu** tam nalepíš bez zakrytí rámu a okamžitě odstraníš tepelný most.
+* **Vnitřní zateplení památek a bytů:** Když dům nesmí změnit historickou fasádu (nebo SVJ nepovolí zateplení zvenku), nalepí se aerogelové desky zevnitř a neubereš si prostor v místnosti.
+* **Podlahy a stropy v místnostech s nízkým stropem:** Ušetří cenné centimetry výšky (např. při rekonstrukci podkroví nebo starého bytu).
+* **Za radiátory a kolem balkonových desek:** Zabrání úniku tepla do zdi nebo promrzání betonového balkonu do interiéru.
+* **Izolace potrubí v úzkých šachtách:** Tenký ovin horkovodních nebo chladicích trubek, kde není místo na tlustou pěnu.
+
+#### B. Oblečení, obuv a outdoor
+* **Vložky do zimních a pracovních bot:** Tenká 2mm vložka izoluje chodidlo od zmrzlého betonu či sněhu lépe než tlustá kožešina a nikdy se nesešlápne.
+* **Zimní bundy, kalhoty a rukavice:** Hřejí v extrémním mrazu bez objemného „nafouknutého“ vzhledu (používá se jako tenká membrána *PrimaLoft Gold Aerogel* nebo *Solarcore*).
+* **Karimatky a spacáky:** Ultra-lehké expediční karimatky pro spaní přímo na sněhu a ledu.
+
+#### C. Technika, průmysl a domácnost
+* **Elektromobily a baterie:** Tenké přepážky mezi články baterií brání šíření požáru (tepelného úniku) a chrání baterii před mrazem.
+* **Moderní spotřebiče:** Izolace stěn lednic, mrazáků a bojlerů (tenčí stěna = větší vnitřní objem při stejných vnějších rozměrech).
+* **Kempování a gastro:** Termohrnky, chladicí boxy a přepravní obaly na léky či potraviny.
+
+---
+
+### 5. Kde ho koupit (ČR i zahraničí)
+
+Aerogel nekoupíš v regálu běžného hobby marketu. Prodává se přes specializované distributory izolací nebo jako součást outdoorového vybavení.
+
+#### Stavební aerogelové rohože a desky (na metráž i desky)
+* **Izolace-info.cz / Nejlevnejsi-izolace.cz** – e-shopy se stavebninami, kde lze pořídit ohebné rohože **Spaceloft** (tloušťka 5 mm a 10 mm), často i na běžné metry.
+* **Stavebniny DEK, Pro-Doma, Izomat** – na objednávku dodávají systémové desky pro vnitřní zateplení s aerogelovou vrstvou od značek **Weber** (*weber.therm aerogel*) nebo **Rigips** (*Rigitherm*).
+* **CIUR a.s.** – český distributor průmyslových a stavebních izolací (dodává rohože *Spaceloft* a vysokoteplotní *Pyrogel*).
+* **Amazon.de / eBay.de** (s doručením do ČR) – hledej hesla *„Aerogel Dämmmatte“* nebo *„Spaceloft 10mm“*. Výhodou je, že tam snadno koupíš menší přířezy (např. 1 × 1,4 m) na pár oken a nemusíš kupovat celou průmyslovou roli.
+
+#### Oblečení, rukavice a vložky do bot s aerogelem
+* **Outdoorové obchody:** **Hudysport.cz**, **Rockpoint.cz**, **4camping.cz**, **Hanibal.cz** nebo **Decathlon** (ve vyhledávání na e-shopu zadej klíčové slovo *„Aerogel“*).
+* **Osvědčené značky:**
+  * *Vložky do bot:* **Solarcore**, **Sidas**, **Olang**, **Toasty Feet**.
+  * *Bundy a rukavice:* **Outdoor Research** (rukavice s aerogelem v dlaních), **Helly Hansen**, **Lowe Alpine**, **Jack Wolfskin**.
+
+---
+
+### Na co si dát při nákupu pozor
+1. **Pozor na „termoizolační nátěry“ s aerogelem:** Nátěr o tloušťce 0,5 mm sice zpříjemní stěnu na dotek, ale fyzikálně **nenahradí** 10mm aerogelovou rohož.
+2. **Kupuj přířezy / metráž:** Celá průmyslová role má desítky metrů čtverečních a stojí desítky tisíc korun – pro byt vždy hledej prodejce, který řeže na m².
+3. **Ochranné pomůcky:** Při řezání stavebních rohoží vždy používej **respirátor FFP2/FFP3** a gumové rukavice.
