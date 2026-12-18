@@ -74,7 +74,14 @@ Po spuštění výše uvedených kroků Raspberry Pi restartujte, aby se aktivov
 sudo reboot
 ```
 
-### Rychlé příkazy pro kontrolu po restartu:
+### Rychlé příkazy pro kontrolu po restartu
 * **Volné místo na SD kartě a v RAM (`tmpfs` / `log2ram`):** `df -h`
 * **Spotřeba operační paměti a `zram`:** `free -h`
 * **Teplota procesoru Raspberry Pi:** `vcgencmd measure_temp`
+
+## 9. Jednořádkový skript pro maximální odlehčení Raspberry Pi OS Lite
+Pokud už máte Raspberry Pi OS Lite, tímto příkazem odstraníte zbytečné balíčky (triggerhappy, modemmanager, avahi, bluez, man-db), vypnete zbytečné služby a necháte systém na holém základu:
+
+```bash
+sudo bash -c 'apt-get purge -y --auto-remove triggerhappy modemmanager bluez bluetooth avahi-daemon cups* man-db apt-listchanges 2>/dev/null || true; systemctl disable --now apt-daily.timer apt-daily-upgrade.timer man-db.timer 2>/dev/null || true; apt-get clean'
+```
